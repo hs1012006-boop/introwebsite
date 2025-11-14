@@ -1,0 +1,1 @@
+console.log("Welcome to Hammad Shah's personal website!");
